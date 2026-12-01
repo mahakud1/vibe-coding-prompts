@@ -67,7 +67,7 @@ my-app/
 
 ## License
 
-MIT. Use, remix and share freely.
+See the [LICENSE](LICENSE) file. Use, remix and share freely.
 
 ---
 
