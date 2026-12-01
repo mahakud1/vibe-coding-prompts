@@ -67,7 +67,7 @@ my-app/
 
 ## License
 
-Licensed under [CC BY 4.0](LICENSE). Use, remix and share freely, with credit to **techmustknow**.
+Licensed under [CC BY 4.0](LICENSE). Use, remix and share freely, with credit to **Srinivas Mahakud**.
 
 ---
 
