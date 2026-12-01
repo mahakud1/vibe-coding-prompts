@@ -71,4 +71,4 @@ Licensed under [CC BY 4.0](LICENSE). Use, remix and share freely, with credit to
 
 ---
 
-Made by **Srinivas Mahakud**. If this helped, star the repo and subscribe for more AI engineering, explained simply.
+Made by **Srinivas Mahakud**. If this helped, star the repo.
